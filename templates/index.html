@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculadora para Secundaria</title>
+</head>
+<body>
+    <h1>Calculadora Simple</h1>
+
+    <h2>Operaciones básicas</h2>
+    <form method="POST">
+        <input type="text" name="num1" placeholder="Número 1">
+        <input type="text" name="num2" placeholder="Número 2"><br><br>
+
+        <button type="submit" name="operacion" value="sumar">Sumar</button>
+        <button type="submit" name="operacion" value="restar">Restar</button>
+        <button type="submit" name="operacion" value="multiplicar">Multiplicar</button>
+        <button type="submit" name="operacion" value="dividir">Dividir</button>
+    </form>
+
+    <h2>Máximo o Mínimo</h2>
+    <form method="POST">
+        <input type="text" name="lista" placeholder="Ej: 3, 8, 1, 4"><br><br>
+        <button type="submit" name="operacion" value="maximo">Máximo</button>
+        <button type="submit" name="operacion" value="minimo">Mínimo</button>
+    </form>
+
+    {% if resultado != "" %}
+        <h3>Resultado: {{ resultado }}</h3>
+    {% endif %}
+</body>
+</html>
